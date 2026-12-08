@@ -1,0 +1,20 @@
+{
+  "name": "plantwebsite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "website to pull data from arduino nano to website to track plant soil moisture",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1",
+    "mongodb": "^7.4.0",
+    "tailwindcss": "^4.3.3"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link href="/src/output.css" rel="stylesheet">
+  <title>HomePage</title>
+</head>
+
+<body>
+
+  <nav class="flex items-center justify-between p-4 bg-emerald-50 shadow-sm border-b border-emerald-100">
+    <span class="text-lg font-bold text-emerald-700 font-mono">Plant Website🪴</span>
+    <ul class="flex space-x-4">
+      <li><a href="/" class="text-emerald-600 hover:text-emerald-800 font-mono">Home</a></li>
+      <li><a href="/data" class="text-emerald-600 hover:text-emerald-800 font-mono">Data</a></li>
+      <li><a href="/info" class="text-emerald-600 hover:text-emerald-800 font-mono">Info</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="font-mono">
+    <h1>Plant Information</h1>
+    <p>This is information and health about your plant!</p>
+  </section>
+
+  <section class="max-w-md mx-auto my-8 p-6 bg-white border border-slate-200 rounded-xl shadow-md">
+    <h1>Plant Data</h1>
+    <p>Know whats up with your plant! Stop letting it down.</p>
+    <p id="name"><strong>Name:</strong> SAMPLE</p>
+    <p id="age"><strong>Age:</strong> SAMPLE</p>
+    <p id="moisture"><strong>Moisture Level:</strong> {{plant.currentMoisture}}</p>
+  </section>
+  <script src="getData.js"> </script>
+</body>
+
+</html>
